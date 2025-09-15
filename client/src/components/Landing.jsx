@@ -58,7 +58,8 @@ const Landing = () => {
 
           {/* Right Content */}
           <div className="space-y-6 md:space-y-8">
-            <div>
+            <div className="flex items-center space-x-3">
+              <img src="/logo.jpg" alt="logo" className="w-10 h-10 rounded-full object-cover border border-transparent" />
               <span className="inline-block text-brown-600 font-medium text-base md:text-lg mb-4">Rasoi Ghar</span>
             </div>
             

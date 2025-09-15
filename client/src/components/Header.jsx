@@ -10,9 +10,10 @@ const Header = () => {
         {/* Desktop Layout */}
         <div className="hidden md:flex items-center justify-between">
           {/* Logo */}
-          <div className="flex-shrink-0">
-            <Link to="/" className="text-2xl font-bold text-white hover:text-orange-200 transition-colors">
-              Rasoighar
+          <div className="flex-shrink-0 flex items-center">
+            <Link to="/" className="flex items-center space-x-3">
+              <img src="/logo.jpg" alt="Rasoighar logo" className="w-10 h-10 rounded-full object-cover border-2 border-white" />
+              <span className="text-2xl font-bold text-white hover:text-orange-200 transition-colors">Rasoighar</span>
             </Link>
           </div>
 
@@ -69,11 +70,9 @@ const Header = () => {
               </svg>
             </div>
 
-            {/* Profile Icon */}
-            <button className="w-8 h-8 rounded-full border-2 border-white flex items-center justify-center">
-              <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
-                <path fillRule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clipRule="evenodd" />
-              </svg>
+            {/* Profile Icon (replace with logo) */}
+            <button className="w-8 h-8 rounded-full border-2 border-white flex items-center justify-center overflow-hidden">
+              <img src="/logo.jpg" alt="profile" className="w-full h-full object-cover" />
             </button>
           </div>
 
