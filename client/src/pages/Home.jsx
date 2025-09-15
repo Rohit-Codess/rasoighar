@@ -16,7 +16,7 @@ const Home = () => {
         <Categories />
         <ProductList products={products} />
       </main>
-      <BottomNavigation />
+      {/* <BottomNavigation /> */}
       <div className="hidden md:block">
         <Footer />
       </div>

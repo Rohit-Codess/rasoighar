@@ -85,7 +85,7 @@ function MobileCarousel({ full = false }) {
   const hClass = full ? 'h-[30vh]' : 'h-36 md:h-48';
 
   return (
-    <div className={`ml-2 w-full ${full ? '' : 'w-40 md:w-56'}`}>
+    <div className={`w-full ${full ? '' : 'w-40 md:w-56'}`}>
       <div className={`w-full ${hClass} rounded-lg shadow-md overflow-hidden`}>
         <img src={imgs[i]} alt={`slide-${i}`} className="w-full h-full object-cover" />
       </div>
