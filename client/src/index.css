@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+/* Custom Tailwind utilities for Rasoighar */
+@layer utilities {
+  .text-brown-800 {
+    color: #4B2E1A;
+  }
+  
+  .text-brown-600 {
+    color: #6B4423;
+  }
+  
+  .text-brown-200 {
+    color: #D2B48C;
+  }
+  
+  .bg-brown-800 {
+    background-color: #4B2E1A;
+  }
+  
+  .bg-brown-600 {
+    background-color: #6B4423;
+  }
+  
+  .border-brown-600 {
+    border-color: #6B4423;
+  }
+  
+  /* Cream colors for premium sweet theme */
+  .bg-cream-50 {
+    background-color: #FFFBF0;
+  }
+  
+  .bg-cream-100 {
+    background-color: #FEF7E0;
+  }
+  
+  .from-cream-50 {
+    --tw-gradient-from: #FFFBF0;
+  }
+  
+  .to-cream-50 {
+    --tw-gradient-to: #FFFBF0;
+  }
+  
+  /* Line clamp utilities */
+  .line-clamp-1 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+    line-clamp: 1;
+  }
+  
+  .line-clamp-2 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+  }
+  
+  /* Scrollbar hide for horizontal scroll */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  
+  /* Premium animations */
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-20px);
+    }
+  }
+  
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  .animate-float-delayed {
+    animation: float 6s ease-in-out infinite;
+    animation-delay: 2s;
+  }
+}
+
+/* Poppins font family */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fafafa;
+}
