@@ -4,7 +4,7 @@ import Banner from '../components/Banner';
 import Categories from '../components/Categories';
 import ProductList from '../components/ProductList';
 import Footer from '../components/Footer';
-import BottomNavigation from '../components/BottomNavigation';
+// import BottomNavigation from '../components/BottomNavigation';
 import products from '../data/products';
 
 const Home = () => {
